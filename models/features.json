@@ -1,0 +1,19 @@
+{
+  "feature_order": [
+    "log_size",
+    "op_type__conv2d",
+    "op_type__elementwise",
+    "op_type__fft",
+    "op_type__matmul",
+    "op_type__reduce_sum",
+    "op_type__scan",
+    "op_type__sort",
+    "op_type__transpose",
+    "dtype__fp16",
+    "dtype__fp32",
+    "cpu_load_bin",
+    "gpu_load_bin",
+    "gpu_mem_bin",
+    "gpu_temp_bin"
+  ]
+}

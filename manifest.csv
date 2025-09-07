@@ -1,0 +1,3 @@
+id,decision
+D:/proj/src/gemm.cu:123,GPU
+D:/proj/src/conv.cu:45,CPU

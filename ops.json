@@ -1,0 +1,20 @@
+[
+  {
+    "id": "D:/proj/src/gemm.cu:123",
+    "operation_type": "matmul",
+    "size_elements": 1073741824,
+    "dtype": "fp32",
+    "func": "cublasSgemm",
+    "source_file": "D:/proj/src/gemm.cu",
+    "line": 123
+  },
+  {
+    "id": "D:/proj/src/conv.cu:45",
+    "operation_type": "conv2d",
+    "size_elements": 65536,
+    "dtype": null,
+    "func": "cudnnConvolutionForward",
+    "source_file": "D:/proj/src/conv.cu",
+    "line": 45
+  }
+]
